@@ -40,7 +40,7 @@ A simple React pizza ordering application built with **React** and **Vite**. Thi
 1. Clone the repository:
 
    ```bash
-   git clone <repository-url>
+   git clone <https://github.com/Furqan0020/pizza-app-react>
    cd 05-pizza-app
    ```
 
