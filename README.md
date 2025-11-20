@@ -18,7 +18,7 @@ A simple React pizza ordering application built with **React** and **Vite**. Thi
 - **Pizza Margherita** - Tomato and mozzarella - €10
 - **Pizza Spinaci** - Tomato, mozzarella, spinach, and ricotta cheese - €12
 - **Pizza Funghi** - Tomato, mozzarella, mushrooms, and onion - €12
-- **Pizza Salamino** - Tomato, mozzarella, and pepperoni - €15 *(Sold Out)*
+- **Pizza Salamino** - Tomato, mozzarella, and pepperoni - €15 _(Sold Out)_
 - **Pizza Prosciutto** - Tomato, mozzarella, ham, arugula, and burrata cheese - €18
 
 ## Tech Stack
@@ -38,12 +38,14 @@ A simple React pizza ordering application built with **React** and **Vite**. Thi
 ### Installation
 
 1. Clone the repository:
+
    ```bash
    git clone <repository-url>
    cd 05-pizza-app
    ```
 
 2. Install dependencies:
+
    ```bash
    npm install
    ```
